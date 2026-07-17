@@ -187,7 +187,7 @@ GEMINI_API_KEY=
 **Sruti Pathak**
 
 - GitHub: https://github.com/srutipathak
-- LinkedIn: https://www.linkedin.com/in/srutipathak/
+- LinkedIn: https://www.linkedin.com/in/pathaksruti2005/
 
 ---
 
